@@ -1,0 +1,7 @@
+Check,Flagged records,Meaning
+Exact duplicate source rows,0,Identical official records; expected to be zero.
+Duplicate PS Number,0,PS Number should be a unique identifier.
+Duplicate S.No.,0,Serial number should be a unique identifier.
+Repeated title,34,Could be an intentional generic title; review in PS context.
+Rare organisation,1,"Portfolio-tail contributor, not an error."
+Parsing / missing-data flag,0,Needs source review after cleaning.

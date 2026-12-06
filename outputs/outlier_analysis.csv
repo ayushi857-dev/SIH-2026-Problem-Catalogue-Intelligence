@@ -1,0 +1,5 @@
+Variable,IQR Lower Bound,IQR Upper Bound,Outlier Records,Note
+Ideas Submitted,,,0,Title length is a review signal; count fields may be constant.
+Idea Submission Capacity,,,0,Title length is a review signal; count fields may be constant.
+Title Character Count,-28.625,202.375,15,Title length is a review signal; count fields may be constant.
+Title Word Count,-4.0,28.0,12,Title length is a review signal; count fields may be constant.

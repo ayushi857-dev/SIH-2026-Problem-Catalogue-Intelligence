@@ -1,0 +1,9 @@
+Column,Raw dtype,Missing before cleaning,Missing after cleaning,Unique values
+S.No.,int64,0,0,226
+Organization,str,0,0,30
+Problem Statement Title,str,0,0,193
+Category,str,0,0,2
+PS Number,str,0,0,226
+Submitted Idea(s) Count,str,0,0,1
+Theme,str,0,0,18
+Deadline for Idea Submission,str,0,0,1
